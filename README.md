@@ -1,4 +1,4 @@
-# eeData
+# ISC2
 ### Projection Decals for Unity's Universal Render Pipeline.
 
 ![alt text](https://github.com/Kink3d/indextree/wiki/Images/Home00.png?raw=true)
